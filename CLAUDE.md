@@ -66,6 +66,7 @@ RPG de mundo aberto para Roblox, inspirado no Albion Online: zonas por risco, du
 6. **Nenhum item pode existir em dois lugares.** Itens têm `uid` gerado só no servidor (ADR-006) e o perfil tem *session locking* (ADR-005), ambos propostos; não crie caminho que permita duplicação. Tudo o que vai para o perfil é uma seção do `ProfileService`, e nenhum serviço apaga dados de jogador no `PlayerRemoving`.
 7. **Código em inglês** (decisão do Davi, 05/11): nomes, comentários, logs, chaves do Config, Remotes, tags, atributos, commits e branches. A documentação em `docs/` e os textos que o jogador vê ficam em português.
 8. Siga `docs/arquitetura/CONVENCOES-DE-CODIGO.md` (nomes, comentários, Git).
+9. **Autoria dos commits** (decisão do Davi, 14/12): todo commit sai com o Davi como autor e committer, `Davi Melo <davimelorosa01@gmail.com>`. No início da sessão, rode `git config user.name "Davi Melo"` e `git config user.email "davimelorosa01@gmail.com"`, e não adicione as linhas `Co-Authored-By` nem `Claude-Session` nas mensagens de commit.
 
 ## Fluxo de uma história
 Use a skill `implementar-historia` (`/implementar-historia US-XXX`). Resumo:
